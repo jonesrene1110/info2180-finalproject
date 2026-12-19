@@ -26,7 +26,10 @@ type ENUM('Sales Lead', 'Support') NOT NULL,
 assigned_to INT,
 created_by INT,
 created_at DATETIME,
-updated_at DATETIME
+updated_at DATETIME,
+FOREIGN KEY (assigned_to) REFERENCES users(id),
+FOREIGN KEY (created_by) REFERENCES users(id)
+
 );
 
 -- Notes
@@ -35,7 +38,9 @@ id INT AUTO_INCREMENT PRIMARY KEY,
 contact_id INT,
 comment TEXT,
 created_by INT,
-created_at DATETIME
+created_at DATETIME,
+FOREIGN KEY (contact_id) REFERENCES contacts(id),
+FOREIGN KEY (created_by) REFERENCES users(id)
 );
 
 INSERT INTO users (firstname, lastname, email, password, Role, created_at)
