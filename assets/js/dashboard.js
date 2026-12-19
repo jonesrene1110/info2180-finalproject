@@ -20,7 +20,7 @@
             var fullName = ((c.title ? c.title + ' ' : '') + c.firstname + ' ' + c.lastname).trim();
             var nameCell = el('td', 'name');
             var nameLink = el('a', null, fullName);
-            nameLink.href = 'contact.php?id=' + encodeURIComponent(c.id);
+          nameLink.href = 'contact_details.php?id=' + encodeURIComponent(c.id);
             nameCell.appendChild(nameLink);
 
             var typeCell = el('td');
@@ -29,7 +29,7 @@
 
             var viewCell = el('td');
             var viewLink = el('a', 'view', 'View');
-            viewLink.href = 'contact.php?id=' + encodeURIComponent(c.id);
+           viewLink.href = 'contact_details.php?id=' + encodeURIComponent(c.id);
             viewCell.appendChild(viewLink);
 
             tr.appendChild(nameCell);
