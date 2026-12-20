@@ -35,4 +35,5 @@ unset($_SESSION['user_message']);
         </form>
     </div></div>
 </div>
+<script src="assets/js/ajax-nav.js"></script>
 </body></html>

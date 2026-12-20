@@ -37,4 +37,5 @@ $users = $stmt->fetchAll();
         <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($_SESSION['csrf_token'], ENT_QUOTES, 'UTF-8') ?>">
         <button class="btn btn-outline-danger" type="submit">Logout</button>
     </form>
-</div></body></html>
+</div><script src="assets/js/ajax-nav.js"></script>
+</body></html>

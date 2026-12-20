@@ -239,6 +239,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     </div>
 
     <script src="assets/js/add_contact.js"></script>
+<script src="assets/js/ajax-nav.js"></script>
 </body>
 
 </html>

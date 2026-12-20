@@ -19,7 +19,6 @@ title VARCHAR(100),
 firstname VARCHAR(100),
 lastname VARCHAR(100),
 email VARCHAR(255),
-password VARCHAR(100),
 telephone VARCHAR(100),
 company VARCHAR(100),
 type ENUM('Sales Lead', 'Support') NOT NULL,
@@ -44,4 +43,4 @@ FOREIGN KEY (created_by) REFERENCES users(id)
 );
 
 INSERT INTO users (firstname, lastname, email, password, Role, created_at)
-VALUES ('John', 'Doe', 'admin@project2.com', SHA2('password123', 256), 'Admin', NOW());
+VALUES ('John', 'Doe', 'admin@project2.com', '$2y$10$wlebXi2x9z0E3NgAf/4z0.YrzI8YN19UEHv3dk5aYGV272aAJpTXy', 'Admin', NOW());

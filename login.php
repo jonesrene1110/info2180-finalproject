@@ -46,5 +46,6 @@ unset($_SESSION['login_error']);
         </div>
     </div>
 </div>
+<script src="assets/js/ajax-nav.js"></script>
 </body>
 </html>

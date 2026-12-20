@@ -229,6 +229,7 @@ $fullName = trim(
 
     <script src="assets/js/contact_details.js"></script>
     <script src="assets/js/add_note.js"></script>
+<script src="assets/js/ajax-nav.js"></script>
 </body>
 
 </html>
