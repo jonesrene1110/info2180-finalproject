@@ -72,7 +72,8 @@ $isAdmin = (($_SESSION['role'] ?? '') === 'Admin');
         </main>
     </div>
 
-    <script src="assets/js/dashboard.js"></script>
+    <script src="assets/js/dashboard.js" data-ajax-rerun></script>
+<script src="assets/js/ajax-nav.js"></script>
 </body>
 
 </html>
