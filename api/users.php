@@ -28,8 +28,8 @@ $password = $_POST['password'] ?? '';
 $role = $_POST['role'] ?? 'Member';
 
 $errors = [];
-if ($firstname === '' || mb_strlen($firstname) > 100) $errors[] = 'Enter a first name of no more than 100 characters.';
-if ($lastname === '' || mb_strlen($lastname) > 100) $errors[] = 'Enter a last name of no more than 100 characters.';
+if ($firstname === '' || strlen($firstname) > 100) $errors[] = 'Enter a first name of no more than 100 characters.';
+if ($lastname === '' || strlen($lastname) > 100) $errors[] = 'Enter a last name of no more than 100 characters.';
 if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 100) $errors[] = 'Enter a valid email address of no more than 100 characters.';
 if (!preg_match('/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/', $password)) $errors[] = 'Password must be at least 8 characters and include an uppercase letter, lowercase letter and number.';
 if (!in_array($role, ['Admin', 'Member'], true)) $errors[] = 'Select a valid user role.';
