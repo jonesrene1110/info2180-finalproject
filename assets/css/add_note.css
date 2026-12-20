@@ -1,0 +1,89 @@
+/* Independent Notes module. */
+.notes {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.notes > h2 {
+    font-size: 16px;
+    padding: 18px;
+    margin: 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.note {
+    padding: 18px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.note h4 { margin: 0 0 8px; font-size: 14px; }
+
+.note p {
+    margin: 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.note small { color: #6b7280; font-size: 12px; }
+.notes-empty, .notes-loading { padding: 18px; margin: 0; font-size: 14px; color: #6b7280; }
+
+/* Darker grey composer against the lighter contact detail page. */
+.note-composer {
+    background: #eef0f3;
+    padding: 15px;
+    width: 100%;
+    border-top: 1px solid #e5e7eb;
+}
+
+.note-composer h3 {
+    font-size: 14px;
+    margin: 0 0 10px;
+    font-weight: 500;
+}
+
+.add-note-form {
+    display: grid;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+.add-note-form textarea {
+    width: 100%;
+    min-height: 110px;
+    resize: vertical;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.add-note-form textarea:focus { outline: 2px solid #a5b4fc; border-color: #4f46e5; }
+
+.add-note-form button {
+    justify-self: end;
+    background: #4f46e5;
+    color: #fff;
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-note-form button:hover { background: #4338ca; }
+.add-note-form button:disabled { opacity: .65; cursor: wait; }
+
+.note-feedback { margin: 12px 0 0; font-size: 14px; color: #6b7280; }
+.note-feedback:empty { display: none; }
+.note-feedback.success { color: #15803d; }
+.note-feedback.error { color: #b91c1c; }
